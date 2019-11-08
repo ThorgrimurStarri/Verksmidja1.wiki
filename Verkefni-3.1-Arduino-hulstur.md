@@ -1,7 +1,7 @@
 Verkefni 3.1 
 * Verkefni 3.1 snerist um það að fyrst hanna og svo 3d prenta út hulstur eða svona halfgerðan kassa/rétthyrning utan um Arduino tölvuna sjálfa. Tilgangur þess er sá að vernda tölvuna og koma í veg fyrir rispur og alls konar skaða sem gæti komið fyrir hana. 
 
-* Það sem þurfti að gera var það að hanna kassa utan um hana, við vorum heppnir þar vegna þess að í tinkercad eða forritinu sem við vorum að nota var hægt að nota svona hálfgerða gervi Arduino tölvu þannig við þurftum ekki að mæla allt ótrulega nákvæmt. En við þurftum samt að hann hulstur sem var ekki of rúmt eða of lítið og þaðþurfti að vera holur fyrir allar snúrur og allt sem þyrfti að geta tengst í tölvuna sjálfa. 
+* Það sem þurfti að gera var það að hanna kassa utan um arduinoið, við vorum heppnir þar vegna þess að í tinkercad eða forritinu sem við vorum að nota var hægt að nota svona hálfgerða gervi Arduino tölvu þannig við þurftum ekki að mæla allt ótrulega nákvæmt. En við þurftum samt að hann hulstur sem var ekki of rúmt eða of lítið og þaðþurfti að vera holur fyrir allar snúrur og allt sem þyrfti að geta tengst í tölvuna sjálfa. 
 
 * 
 
