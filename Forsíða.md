@@ -2,8 +2,8 @@
  Verksmiðja 1 
 
 * Verkefni 3
- [Arduino hulstur](https://github.com/ThorgrimurStarri/Verksmidja1/wiki/Verkefni-3.1-Arduino-hulstur)
- [Geymslukassi](https://github.com/ThorgrimurStarri/Verksmidja1/wiki/Verkefni-3.2-Geymslukassi)
+*[Arduino hulstur](https://github.com/ThorgrimurStarri/Verksmidja1/wiki/Verkefni-3.1-Arduino-hulstur)
+*[Geymslukassi](https://github.com/ThorgrimurStarri/Verksmidja1/wiki/Verkefni-3.2-Geymslukassi)
 
 * Verkefni 4 
- [RGB LED](https://github.com/ThorgrimurStarri/Verksmidja1/wiki/Verkefni-4-RGB-LED)
+*[RGB LED](https://github.com/ThorgrimurStarri/Verksmidja1/wiki/Verkefni-4-RGB-LED)
