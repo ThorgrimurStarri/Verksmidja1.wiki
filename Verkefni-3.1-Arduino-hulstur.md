@@ -7,6 +7,6 @@ Verkefni 3.1
 
 * Það sem við notuðum var 3d hönnunartól sem er á Tinkercad.com og þar var svona hálfgerð Arduino tölva sem við gátum búið til í kringum. Það sem ég gerði var það að ég tók fyrst ferhyrning og gerði hann flatann og gerði hann u.þ.b jafn langan í botninn og arduinoin sjálf. Síðan breikkaði ég hana aðeins svo að það yrði smá aukapláss og pláss fyrir veggi. Síðan tók ég nokkra kassa í viðbót og teygði og togaði þá til til þess að búa til veggi. Svo combine-aði ég allt þetta saman svo þetta yrði fast saman. Svo gerði ég svipað og ég gerði fyrir þakið og ég gerði fyrir botninn nema bara núna þurfti það að passa yfir hulstrið/kassann, svo gerði ég auka plötu undir hann svo ég gæti haft hann á sínum stað. Svo gerði ég allar holur fyrir allt sem þurfti að geta gerst og bætti við smá stuðning inn í kassan svo Arduinoin myndi vera kjurr.
 
-*
+* [Hommi](https://www.tinkercad.com/things/jh2mxEcJuIk-thsh-arduino-box/edit)
 
 *
