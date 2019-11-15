@@ -9,4 +9,4 @@ Verkefni 3.1
 
 * [Linkur á hönnuna inn á tinkercad](https://www.tinkercad.com/things/jh2mxEcJuIk-thsh-arduino-box/edit)
 
-*
+* <a id="raw-url" href="/ThorgrimurStarri/Verksmidja1/Þsh Arduino Box.stl">Hönnunarteikning til niðurhals</a>
