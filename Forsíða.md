@@ -3,9 +3,9 @@
 
 * Verkefni 3
 
-[Arduino hulstur](https://github.com/ThorgrimurStarri/Verksmidja1/wiki/Verkefni-3.1-Arduino-hulstur)
+[3.1 Arduino hulstur](https://github.com/ThorgrimurStarri/Verksmidja1/wiki/Verkefni-3.1-Arduino-hulstur)
 
-[Geymslukassi](https://github.com/ThorgrimurStarri/Verksmidja1/wiki/Verkefni-3.2-Geymslukassi)
+[3.2 Geymslukassi](https://github.com/ThorgrimurStarri/Verksmidja1/wiki/Verkefni-3.2-Geymslukassi)
 
 * Verkefni 4 
 
