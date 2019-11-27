@@ -8,7 +8,7 @@
 
 
 5.2 
-[Potentiometer (Analog Input)] (https://github.com/ThorgrimurStarri/Verksmidja1/blob/master/Arduino2.mp4)
+[Potentiometer Analog Input](https://github.com/ThorgrimurStarri/Verksmidja1/blob/master/Arduino2.mp4)
 * Það er verið að vinna með high og low gildi.
 * Það myndi breyta rosalega litlu vegna þess að analog pinni getur unnið eins og digital pinni.
 
