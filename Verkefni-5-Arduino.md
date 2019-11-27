@@ -30,7 +30,7 @@
 * Vegna þess að þéttarinn virkar sem rafgeymir fyrir mótorinn til að nota, þannig að þegar hann ræsir tekur hann hleðslu frá þéttinum sem og Arduino hafa.
 * Vegna þess að stjórnkerfið á PWM staðpúlsum er ekki fær um að koma beiðnum yfir handahófskennt svið - verður að takmarka kortlagningu púlsbreiddar til stöðu og það er skynsamlega sett upp til að kortleggja eitthvað sem tengist gagnlegu sviðinu.
 
-5. 
+5.7
 [Light Theremin (hátalari og ljósviðnám)]
 * Frequency-ið er gefin upp í lotum á sekúndu, eða Hz. Duty cycles er prósent af þeim tíma sem merkið helst á háu stigi. Það er venjulega gefið upp sem hlutfall tímabilsins. Sem dæmi hefur 100MHz merki (100 milljónir cycles á sekúndu) 10 nanósekúndur duty cycle.
 *Vegna þess að tíðni er mæld í "Cycles" og hz er ein "Cycle" á sekúndu.
