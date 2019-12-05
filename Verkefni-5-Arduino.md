@@ -17,7 +17,7 @@ Verkefni 5 Arduino
 * Það á við um hversu hratt það sendir skilaboð til að hafa samskipti við aðra hluti, í þessu tilviki 9600 bitar á sekúndu, og ef ég breyti gildinu þá breyti ég hraða á samskiptunum.
 
 5.4 
-[Photoresistor (Analog Input)]
+[Photoresistor (Analog Input)] (https://github.com/ThorgrimurStarri/Verksmidja1/blob/master/Arduino4.mp4)
 * "0, 1023" er inputið og "0, 255" er outputtið, semsagt fyrri tölurnar er hversu mikið hann mun skynja og hinar eru output hversu mikið ljós á að skila eftir því hversu mikið inputið er.
 
 5.5 
