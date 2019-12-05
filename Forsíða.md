@@ -14,3 +14,8 @@
 * Verkefni 5 
 
 [Verkefni 5](https://github.com/ThorgrimurStarri/Verksmidja1/wiki/Verkefni-5)
+
+* Lokaverkefni 
+
+[Lokaverkefni](https://github.com/ThorgrimurStarri/Verksmidja1/wiki/Lokaverkefni)
+
