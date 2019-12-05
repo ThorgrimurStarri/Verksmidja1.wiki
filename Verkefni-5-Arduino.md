@@ -1,4 +1,4 @@
-* Verkefni 5 
+Verkefni 5 Arduino
 
 5.1 
 [Arduino Pushbutton](https://github.com/ThorgrimurStarri/Verksmidja1/blob/master/Arduino1.mp4)
