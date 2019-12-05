@@ -21,7 +21,7 @@ Verkefni 5 Arduino
 * "0, 1023" er inputið og "0, 255" er outputtið, semsagt fyrri tölurnar er hversu mikið hann mun skynja og hinar eru output hversu mikið ljós á að skila eftir því hversu mikið inputið er.
 
 5.5 
-[Ultrasonic Distance Sensor]
+[Ultrasonic Distance Sensor](https://github.com/ThorgrimurStarri/Verksmidja1/blob/master/Arduino5.mp4)
 * Það les frá pinna og í þessu tilfelli echopin, les hvers konar merki á að lesa high eða low, í þessu tilfelli high, og seinasti dálkurinn er biðin í míkrósekúndum.
 
 5.6 
