@@ -22,7 +22,9 @@
 
 5.5 
 [Ultrasonic Distance Sensor]
+
 *Hér er eingöngu sentimetra kóði
+
 *Það les frá pinna og í þessu tilfelli echopin, les hvers konar merki á að lesa high eða low, í þessu tilfelli high, og seinasti dálkurinn er biðin í míkrósekúndum.
 
 5.6 
