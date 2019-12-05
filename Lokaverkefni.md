@@ -1,2 +1,2 @@
-* Lokaverkefni í Vesm 
-* Veifandi jólasveinn
+ Lokaverkefni í Vesm01 
+ Veifandi jólasveinn
